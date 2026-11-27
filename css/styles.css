@@ -111,8 +111,8 @@
   --orb-sapphire: .55;
   --orb-ocean: .16;
   --orb-jade: .16;
-  --logo-outline: transparent;
-  --logo-glow: .85;
+  --mark-a: var(--ocean);
+  --mark-b: var(--jade);
 
   color-scheme: dark;
 }
@@ -142,8 +142,8 @@
   --orb-sapphire: .22;
   --orb-ocean: .3;
   --orb-jade: .45;
-  --logo-outline: var(--text);
-  --logo-glow: .35;
+  --mark-a: var(--sapphire);
+  --mark-b: #0FA36B;
 
   color-scheme: light;
 }
@@ -308,24 +308,20 @@ img { max-width: 100%; display: block; }
 }
 
 .logo { display: inline-flex; align-items: center; color: var(--text); }
-.wordmark { display: block; height: 34px; width: auto; overflow: visible; }
+.wordmark { display: block; height: 27px; width: auto; overflow: visible; }
 
-/* The 3 is a neon tube: glow, tube and a bright core */
-.neon__glow { stroke: var(--jade); opacity: var(--logo-glow); transition: opacity .3s ease; }
-.neon__outline { stroke: var(--logo-outline); }
-.neon__tube { stroke: var(--jade); }
-.neon__core { stroke: #F2FFF2; opacity: .55; }
-.logo:hover .neon__glow { opacity: 1; }
+/* The 3 is two code chevrons in the brand gradient (full logo files in assets/brand) */
+.mark__a { stop-color: var(--mark-a); }
+.mark__b { stop-color: var(--mark-b); }
+.mark { transition: transform .3s cubic-bezier(.2, .7, .3, 1); }
+.logo:hover .mark { transform: translateX(60px); } /* SVG units: about 2 px on screen */
 
-/* It switches on like a real sign when the page loads */
-.nav .neon { animation: neon-on 1.3s linear .35s both; }
-@keyframes neon-on {
-  0%       { opacity: .12; }
-  8%       { opacity: 1; }
-  12%      { opacity: .2; }
-  20%      { opacity: 1; }
-  24%      { opacity: .35; }
-  30%, 100% { opacity: 1; }
+/* It types itself in like a prompt when the page loads */
+.nav .mark path { stroke-dasharray: 1 1; animation: mark-draw .9s cubic-bezier(.6, 0, .25, 1) .3s both; }
+@keyframes mark-draw {
+  from { stroke-dashoffset: 1; opacity: 0; }
+  8%   { opacity: 1; }
+  to   { stroke-dashoffset: 0; opacity: 1; }
 }
 
 .nav__menu {
@@ -1858,7 +1854,7 @@ img { max-width: 100%; display: block; }
   .scene *::before,
   .scene *::after { animation-duration: 0s !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; }
   .reel__tab.is-active::after { animation: none; transform: none; }
-  .nav .neon { animation: none; }
+  .nav .mark path { animation: none; }
   .btn-neon { animation: none; }
   .is-visible .neon-title { animation: none; }
   .quick__btn::before { animation: none; }

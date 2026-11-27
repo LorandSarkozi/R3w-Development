@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="42 -736 2077.6 772" width="519.4" height="193" role="img" aria-label="R3w Development">
+<title>R3w Development</title>
+<defs><linearGradient id="r3w-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0.3" x2="0" y2="59.7"><stop offset="0" stop-color="#00D3FB"/><stop offset="1" stop-color="#83FD80"/></linearGradient></defs>
+<path fill="#FFFFFF" d="M66 0V-700H370Q436 -700 485 -677Q534 -654 561 -612Q588 -570 588 -513V-501Q588 -438 558 -399Q528 -360 484 -342V-324Q524 -322 546 -296.5Q568 -271 568 -229V0H436V-210Q436 -234 423.5 -249Q411 -264 382 -264H198V0ZM198 -384H356Q403 -384 429.5 -409.5Q456 -435 456 -477V-487Q456 -529 430 -554.5Q404 -580 356 -580H198Z"/>
+<g transform="translate(657.2 -715.7) scale(12.1886)"><path d="M7 6L37 19L18 30L37 41L7 54" fill="none" stroke="url(#r3w-grad)" stroke-width="11.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path fill="#FFFFFF" d="M1349.6 0 1257.6 -700H1388.6L1456.6 -92H1474.6L1562.6 -700H1790.6L1878.6 -92H1896.6L1964.6 -700H2095.6L2003.6 0H1775.6L1685.6 -622H1667.6L1577.6 0Z"/>
+</svg>

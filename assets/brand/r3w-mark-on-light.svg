@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.3 -0.7 43.4 61.4" width="81" height="117" role="img" aria-label="R3w">
+<title>R3w</title>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0.3" x2="0" y2="59.7"><stop offset="0" stop-color="#0042AC"/><stop offset="1" stop-color="#0FA36B"/></linearGradient></defs>
+<path d="M7 6L37 19L18 30L37 41L7 54" fill="none" stroke="url(#g)" stroke-width="11.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
