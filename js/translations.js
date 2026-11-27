@@ -3,6 +3,12 @@
 const TRANSLATIONS = {
   ro: {
     'ui.menuClose': 'Închide meniul',
+
+    'consent.title': 'Cookie-uri',
+    'consent.text': 'Folosesc cookie-uri Google Analytics doar dacă ești de acord, ca să văd câți oameni vizitează site-ul și ce pagini citesc. Nu le folosesc pentru reclame.',
+    'consent.more': 'Detalii',
+    'consent.reject': 'Refuz',
+    'consent.accept': 'Accept',
   },
 
   hu: {
@@ -172,6 +178,15 @@ const TRANSLATIONS = {
     'form.send': 'Üzenet küldése',
 
     'footer.rights': 'Minden jog fenntartva.',
+    'footer.privacy': 'Adatvédelem',
+    'footer.cookies': 'Süti beállítások',
+    'footer.legal': 'Jogi információk',
+
+    'consent.title': 'Sütik',
+    'consent.text': 'Csak akkor használok Google Analytics sütiket, ha beleegyezel, hogy lássam, hányan látogatják az oldalt és mely oldalakat olvassák. Hirdetésekre nem használom őket.',
+    'consent.more': 'Részletek',
+    'consent.reject': 'Elutasítom',
+    'consent.accept': 'Elfogadom',
   },
 
   en: {
@@ -341,5 +356,14 @@ const TRANSLATIONS = {
     'form.send': 'Send message',
 
     'footer.rights': 'All rights reserved.',
+    'footer.privacy': 'Privacy',
+    'footer.cookies': 'Cookie settings',
+    'footer.legal': 'Legal information',
+
+    'consent.title': 'Cookies',
+    'consent.text': 'I only use Google Analytics cookies if you agree, to see how many people visit the site and which pages they read. I never use them for ads.',
+    'consent.more': 'Details',
+    'consent.reject': 'Reject',
+    'consent.accept': 'Accept',
   },
 };

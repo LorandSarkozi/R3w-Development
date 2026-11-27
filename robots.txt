@@ -1,0 +1,5 @@
+# Every page is public; the 404 page carries its own noindex tag.
+User-agent: *
+Allow: /
+
+Sitemap: https://r3wdev.ro/sitemap.xml

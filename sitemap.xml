@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://r3wdev.ro/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <image:image><image:loc>https://r3wdev.ro/assets/lorand.jpg</image:loc></image:image>
+    <image:image><image:loc>https://r3wdev.ro/assets/projects/prestige-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://r3wdev.ro/assets/projects/barber-1.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://r3wdev.ro/development/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://r3wdev.ro/automation/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://r3wdev.ro/security/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://r3wdev.ro/weddings/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://r3wdev.ro/airbnb/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://r3wdev.ro/confidentialitate/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+</urlset>

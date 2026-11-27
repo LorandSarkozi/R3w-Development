@@ -1,0 +1,128 @@
+// Hungarian and English texts for the privacy policy. Romanian is in index.html.
+Object.assign(TRANSLATIONS.hu, {
+  'meta.title': 'Adatvédelmi és süti tájékoztató | R3w Development',
+  'meta.desc': 'Milyen adatokat gyűjt az r3wdev.ro, miért, meddig őrzi meg őket, és hogyan rendelkezhetsz róluk. A Google Analytics csak a beleegyezéseddel fut.',
+
+  'page.back': 'Vissza az oldalra',
+  'page.label': 'Adatvédelem',
+  'page.title': 'Az adataid, <span class="mark">érthetően.</span>',
+  'page.lead': 'Milyen adatokat gyűjtök, miért, meddig őrzöm meg őket, és hogyan rendelkezhetsz róluk. Röviden: a beleegyezésed nélkül az oldal egyetlen sütit sem használ.',
+  'page.updated': 'Utolsó frissítés: 2026. november 26.',
+
+  'page.who.title': 'Ki vagyok',
+  'page.who.p1': 'Az r3wdev.ro az R3w Development oldala, vagyis az enyém: Sarkozi Lorand, Déva, Románia. Én döntök arról, mi történik az oldalon keletkező adatokkal, és én is felelek értük.',
+  'page.who.p2': 'Elérsz a',
+  'page.who.or': 'címen vagy a',
+
+  'page.data.title': 'Milyen adatokat gyűjtök',
+  'page.data.contact': '<b>Amikor kapcsolatba lépsz velem.</b> A kapcsolatfelvételi űrlap semmit sem küld az oldalon keresztül, csak megnyitja az e-mail alkalmazásodat a kitöltött üzenettel. Az adatokat csak akkor kapom meg, amikor te elküldöd az e-mailt, ugyanúgy, mint amikor közvetlenül írsz, felhívsz vagy WhatsAppon üzensz: a neved, az e-mail-címed vagy telefonszámod, és amit írsz.',
+  'page.data.stats': '<b>Látogatási statisztika, csak a beleegyezéseddel.</b> Ha a sütiknél az „Elfogadom” gombra kattintasz, a Google Analytics megmutatja, hányan látogatják az oldalt, mely oldalakat olvassák, milyen eszközről, és nagyjából melyik országból vagy városból. Azt nem látom, hogy ki vagy.',
+  'page.data.prefs': '<b>A beállításaid.</b> A téma (világos vagy sötét), a nyelv és a sütikkel kapcsolatos döntésed csak a böngésződben tárolódik, hozzám nem jut el.',
+
+  'page.why.title': 'Miért és milyen jogalapon',
+  'page.why.contact': '<b>Hogy válaszoljak és ajánlatot adjak,</b> mert te kérted, egy esetleges szerződés előtt (GDPR 6. cikk (1) bekezdés b) pont).',
+  'page.why.stats': '<b>A látogatási statisztika</b> csak a beleegyezésed alapján (GDPR 6. cikk (1) bekezdés a) pont), amelyet bármikor visszavonhatsz.',
+  'page.why.prefs': '<b>A böngészőben tárolt beállítások</b> feltétlenül szükségesek ahhoz, hogy az oldal úgy jelenjen meg, ahogy választottad, ezért ezekhez nem kérek beleegyezést.',
+
+  'page.cookies.title': 'Sütik és helyi tárolás',
+  'page.cookies.p1': 'A beleegyezésed nélkül az oldal egyetlen sütit sem helyez el. A betűtípusokat maga az oldal tárolja, így azok sem küldenek adatot a Google-nek.',
+  'page.cookies.name': 'Név',
+  'page.cookies.what': 'Mire való',
+  'page.cookies.time': 'Meddig',
+  'page.cookies.ga': 'Megkülönbözteti a látogatókat a statisztikában.<small>Google Analytics, csak a beleegyezéseddel</small>',
+  'page.cookies.gas': 'Megjegyzi az aktuális látogatást.<small>Google Analytics, csak a beleegyezéseddel</small>',
+  'page.cookies.consent': 'Megjegyzi, mit választottál a sütiknél.<small>Csak a böngésződben</small>',
+  'page.cookies.theme': 'Megjegyzi a választott témát.<small>Csak a böngésződben</small>',
+  'page.cookies.lang': 'Megjegyzi a választott nyelvet.<small>Csak a böngésződben</small>',
+  'page.cookies.13m': '13 hónap',
+  'page.cookies.12m': '12 hónap',
+  'page.cookies.forever': 'Amíg nem törlöd',
+  'page.cookies.change': 'A döntésedet bármikor megváltoztathatod, ugyanolyan könnyen, ahogy meghoztad.',
+
+  'page.who2.title': 'Ki látja még az adatokat',
+  'page.who2.google': '<b>A Google</b> (Google Ireland Limited) a statisztikához, csak ha elfogadtad. A Google az adatokat az USA-ban is kezelheti, az EU–USA adatvédelmi keretrendszer (Data Privacy Framework) alapján. A Google Signalst és mindenféle hirdetési felhasználást kikapcsoltam.',
+  'page.who2.mail': '<b>Az e-mail-szolgáltatóm</b> (Yahoo), ahová a nekem küldött e-mailek érkeznek.',
+  'page.who2.wa': '<b>A WhatsApp</b> (Meta), ha ott írsz nekem.',
+  'page.who2.sell': 'Az adataidat nem adom el, és senki másnak nem adom tovább.',
+
+  'page.keep.title': 'Meddig őrzöm meg őket',
+  'page.keep.contact': '<b>Az üzeneteket és az elérhetőségeket:</b> amíg egyeztetünk és együtt dolgozunk, utána legfeljebb 2 évig. A számlázással kapcsolatos iratokat annyi ideig őrzöm, ameddig a törvény előírja.',
+  'page.keep.stats': '<b>A Google Analytics statisztikát:</b> legfeljebb 14 hónapig, utána automatikusan törlődik.',
+  'page.keep.cookies': '<b>A statisztikai sütiket:</b> legfeljebb 13 hónapig, utána lejárnak.',
+
+  'page.rights.title': 'A jogaid',
+  'page.rights.p1': 'Bármikor kérheted, hogy:',
+  'page.rights.r1': 'megmutassam, milyen adataid vannak nálam;',
+  'page.rights.r2': 'kijavítsam vagy töröljem őket;',
+  'page.rights.r3': 'csak korlátozottan vagy egyáltalán ne használjam őket;',
+  'page.rights.r4': 'olyan formátumban küldjem el őket, amelyet máshová is magaddal vihetsz.',
+  'page.rights.p2': 'Írj a lorand.sarkozi25@yahoo.com címre, és legfeljebb egy hónapon belül válaszolok. Ha visszavonod a statisztikához adott beleegyezésed, az nem érinti a korábban gyűjtött adatokat.',
+  'page.rights.p3': 'Ha úgy érzed, nem tartottam tiszteletben a jogaidat, panaszt tehetsz a romániai adatvédelmi hatóságnál (ANSPDCP):',
+
+  'page.changes.title': 'Változások',
+  'page.changes.p1': 'Ha itt valami fontosat megváltoztatok, frissítem a fenti dátumot. Ha más sütiket kezdek használni, újra a beleegyezésedet kérem.',
+});
+
+Object.assign(TRANSLATIONS.en, {
+  'meta.title': 'Privacy & Cookie Policy | R3w Development',
+  'meta.desc': 'What data r3wdev.ro collects, why, how long it is kept and how you control it. Google Analytics only runs with your consent.',
+
+  'page.back': 'Back to the site',
+  'page.label': 'Privacy',
+  'page.title': 'Your data, <span class="mark">in plain words.</span>',
+  'page.lead': 'What data I collect, why, how long I keep it and how you control it. In short: without your consent, this site uses no cookies at all.',
+  'page.updated': 'Last updated: 26 November 2026',
+
+  'page.who.title': 'Who I am',
+  'page.who.p1': 'r3wdev.ro belongs to R3w Development, which is me, Lorand Sarkozi, from Deva, Romania. I decide what happens to the data on this site and I am responsible for it.',
+  'page.who.p2': 'You can reach me at',
+  'page.who.or': 'or on',
+
+  'page.data.title': 'What data I collect',
+  'page.data.contact': '<b>When you contact me.</b> The contact form sends nothing through the site; it only opens your email app with the message filled in. I only get your details once you send that email, just like when you write to me directly, call me or message me on WhatsApp: your name, your email or phone number and what you write.',
+  'page.data.stats': '<b>Visitor statistics, only with your consent.</b> If you click “Accept” on cookies, Google Analytics shows me how many people visit the site, which pages they read, on what kind of device and roughly from which country or city. I cannot see who you are.',
+  'page.data.prefs': '<b>Your preferences.</b> The theme (light or dark), the language and your cookie choice are saved only in your browser and never reach me.',
+
+  'page.why.title': 'Why, and on what legal basis',
+  'page.why.contact': '<b>To reply and send you an offer,</b> because you asked for it, before a possible contract (Art. 6(1)(b) GDPR).',
+  'page.why.stats': '<b>Visitor statistics,</b> only based on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.',
+  'page.why.prefs': '<b>Preferences saved in your browser</b> are strictly necessary for the site to look the way you chose, so I don\'t ask for consent for them.',
+
+  'page.cookies.title': 'Cookies and local storage',
+  'page.cookies.p1': 'Without your consent, the site sets no cookies at all. The fonts are hosted on this site too, so they don\'t send any data to Google either.',
+  'page.cookies.name': 'Name',
+  'page.cookies.what': 'What it does',
+  'page.cookies.time': 'How long',
+  'page.cookies.ga': 'Tells visitors apart in the statistics.<small>Google Analytics, only with your consent</small>',
+  'page.cookies.gas': 'Remembers the current visit.<small>Google Analytics, only with your consent</small>',
+  'page.cookies.consent': 'Remembers your cookie choice.<small>Only in your browser</small>',
+  'page.cookies.theme': 'Remembers the theme you picked.<small>Only in your browser</small>',
+  'page.cookies.lang': 'Remembers the language you picked.<small>Only in your browser</small>',
+  'page.cookies.13m': '13 months',
+  'page.cookies.12m': '12 months',
+  'page.cookies.forever': 'Until you delete it',
+  'page.cookies.change': 'You can change your choice at any time, as easily as you made it.',
+
+  'page.who2.title': 'Who else sees the data',
+  'page.who2.google': '<b>Google</b> (Google Ireland Limited), for statistics, only if you accepted. Google may also process the data in the US, under the EU-US Data Privacy Framework. I have turned off Google Signals and any use for advertising.',
+  'page.who2.mail': '<b>My email provider</b> (Yahoo), where the emails you send me arrive.',
+  'page.who2.wa': '<b>WhatsApp</b> (Meta), if you choose to message me there.',
+  'page.who2.sell': 'I don\'t sell your data or pass it on to anyone else.',
+
+  'page.keep.title': 'How long I keep it',
+  'page.keep.contact': '<b>Messages and contact details:</b> while we talk and work together, then for at most 2 years. Anything related to invoicing is kept for as long as the law requires.',
+  'page.keep.stats': '<b>Google Analytics statistics:</b> at most 14 months, then they are deleted automatically.',
+  'page.keep.cookies': '<b>Statistics cookies:</b> at most 13 months, then they expire.',
+
+  'page.rights.title': 'Your rights',
+  'page.rights.p1': 'At any time you can ask me to:',
+  'page.rights.r1': 'show you what data I have about you;',
+  'page.rights.r2': 'correct or delete it;',
+  'page.rights.r3': 'use it only in a limited way, or not at all;',
+  'page.rights.r4': 'send it to you in a format you can take elsewhere.',
+  'page.rights.p2': 'Write to me at lorand.sarkozi25@yahoo.com and I will reply within one month at most. Withdrawing your consent for statistics doesn\'t affect what was collected before.',
+  'page.rights.p3': 'If you think I haven\'t respected your rights, you can complain to the Romanian data protection authority (ANSPDCP):',
+
+  'page.changes.title': 'Changes',
+  'page.changes.p1': 'If I change anything important here, I update the date above. If I start using other cookies, I will ask for your consent again.',
+});

@@ -5,13 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>R3w Security | Verificarea securității site-ului tău</title>
   <meta name="description" content="Îți verific site-ul cum l-ar verifica un atacator și primești un raport clar: ce am găsit, cât de grav e și cum se repară.">
+  <link rel="canonical" href="https://r3wdev.ro/security/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Lorand Sarkozi">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="R3w Development">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:url" content="https://r3wdev.ro/security/">
+  <meta property="og:title" content="R3w Security | Verificarea securității site-ului tău">
+  <meta property="og:description" content="Îți verific site-ul cum l-ar verifica un atacator și primești un raport clar: ce am găsit, cât de grav e și cum se repară.">
+  <meta property="og:image" content="https://r3wdev.ro/assets/og/security.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="R3w Security: verificarea securității site-ului tău">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#040A18">
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="../css/service.css">
   <link rel="stylesheet" href="page.css">
@@ -23,6 +38,93 @@
       try { saved = localStorage.getItem('theme'); } catch (e) {}
       root.dataset.theme = saved || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
     })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://r3wdev.ro/security/#service",
+        "name": "Audit de securitate pentru site-uri web",
+        "description": "Îți verific site-ul cum l-ar verifica un atacator și primești un raport clar: ce am găsit, cât de grav e și cum se repară.",
+        "url": "https://r3wdev.ro/security/",
+        "provider": {
+          "@type": "ProfessionalService",
+          "@id": "https://r3wdev.ro/#business",
+          "name": "R3w Development",
+          "url": "https://r3wdev.ro/"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "România"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "R3w Development",
+            "item": "https://r3wdev.ro/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Security",
+            "item": "https://r3wdev.ro/security/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://r3wdev.ro/security/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Îmi poate strica site-ul testarea?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nu ar trebui. Testele sunt alese ca să nu modifice și să nu șteargă nimic, iar pe cele mai grele le facem într-un interval stabilit împreună, cu un backup făcut înainte."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cât durează?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pentru un site de prezentare, de obicei câteva zile. Un magazin online sau o aplicație cu conturi durează mai mult. După ce văd site-ul îți spun un termen clar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Mă ajuți și să repar problemele?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Da. Le pot rezolva eu sau pot lucra cu cine îți administrează site-ul acum. La final verific din nou că totul e reparat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Datele mele rămân confidențiale?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Da. Raportul ajunge doar la tine, iar ce găsesc nu folosesc și nu împărtășesc în niciun alt scop."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cât de des ar trebui verificat un site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Măcar o dată pe an și de fiecare dată când schimbi ceva important, cum ar fi o funcție nouă, plăți online sau o mutare pe alt server."
+            }
+          }
+        ]
+      }
+    ]
+  }
   </script>
 </head>
 <body>
@@ -447,6 +549,10 @@
         </svg>
       </a>
       <p>© <span id="year"></span> R3w Development. <span data-i18n="footer.rights">Toate drepturile rezervate.</span></p>
+      <nav class="footer__links" aria-label="Informații legale" data-i18n-label="footer.legal">
+        <a href="../confidentialitate/" class="footer__privacy" data-i18n="footer.privacy">Confidențialitate</a>
+        <button type="button" data-consent-open data-i18n="footer.cookies">Setări cookie-uri</button>
+      </nav>
     </div>
       <!-- Quick contact on phones -->
       <div class="quick">

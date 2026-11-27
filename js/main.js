@@ -1,6 +1,10 @@
 // Where contact form messages are sent
 const CONTACT_EMAIL = 'lorand.sarkozi25@yahoo.com';
 
+// Your Google Analytics 4 ID (Admin > Data streams), e.g. 'G-AB12CD34EF'.
+// Analytics loads only after the visitor accepts cookies; while this is empty, nothing is sent.
+const GA_MEASUREMENT_ID = '';
+
 const root = document.documentElement;
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const store = {
@@ -386,6 +390,80 @@ if (contactForm) {
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 }
+
+// ---------- Cookies & Google Analytics ----------
+
+const CONSENT_KEY = 'consent';
+const CONSENT_MAX_AGE = 365 * 24 * 60 * 60 * 1000; // ask again after a year
+
+function savedConsent() {
+  try {
+    const saved = JSON.parse(store.get(CONSENT_KEY));
+    if (saved && Date.now() - saved.at < CONSENT_MAX_AGE) return saved.analytics;
+  } catch (e) {}
+  return null;
+}
+
+function loadAnalytics() {
+  if (!GA_MEASUREMENT_ID || window.gtag) return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  gtag('js', new Date());
+  // 13 months, the longest EU regulators accept for analytics cookies
+  gtag('config', GA_MEASUREMENT_ID, { allow_google_signals: false, cookie_expires: 395 * 24 * 60 * 60 });
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+  document.head.appendChild(script);
+}
+
+// Withdrawing consent has to stop the tracking too, so the _ga cookies go as well
+function stopAnalytics() {
+  window[`ga-disable-${GA_MEASUREMENT_ID}`] = true;
+  const host = location.hostname.replace(/^www\./, '');
+  document.cookie.split(';').map((c) => c.split('=')[0].trim()).filter((name) => name.startsWith('_ga')).forEach((name) => {
+    [`; domain=.${host}`, ''].forEach((domain) => { document.cookie = `${name}=; Max-Age=0; path=/${domain}`; });
+  });
+}
+
+const consent = document.createElement('div');
+consent.className = 'consent glass';
+consent.setAttribute('role', 'dialog');
+consent.setAttribute('aria-labelledby', 'consent-title');
+consent.innerHTML = `
+  <p class="consent__title" id="consent-title" data-i18n="consent.title"></p>
+  <p class="consent__text"><span data-i18n="consent.text"></span> <a data-i18n="consent.more"></a></p>
+  <div class="consent__actions">
+    <button type="button" class="btn btn--small btn--ghost" data-consent="no" data-i18n="consent.reject"></button>
+    <button type="button" class="btn btn--small btn--ghost" data-consent="yes" data-i18n="consent.accept"></button>
+  </div>`;
+consent.querySelector('a').href = document.querySelector('.footer__privacy').getAttribute('href');
+document.body.appendChild(consent);
+
+const showConsent = (show) => consent.classList.toggle('is-shown', show);
+
+consent.querySelectorAll('[data-consent]').forEach((btn) =>
+  btn.addEventListener('click', () => {
+    const analytics = btn.dataset.consent === 'yes';
+    store.set(CONSENT_KEY, JSON.stringify({ analytics, at: Date.now() }));
+    showConsent(false);
+    if (analytics) loadAnalytics();
+    else stopAnalytics();
+  })
+);
+
+// "Cookie settings" in the footer, so a choice can be changed as easily as it was made
+document.querySelectorAll('[data-consent-open]').forEach((btn) =>
+  btn.addEventListener('click', () => {
+    showConsent(true);
+    consent.querySelector('button').focus();
+  })
+);
+
+const consentChoice = savedConsent();
+if (consentChoice === true) loadAnalytics();
+else if (consentChoice === null) setTimeout(() => showConsent(true), 600);
 
 document.getElementById('year').textContent = new Date().getFullYear();
 

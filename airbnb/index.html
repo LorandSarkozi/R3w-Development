@@ -5,13 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>R3w AirBnb | Ghidul digital pentru oaspeții tăi</title>
   <meta name="description" content="Un site privat, nelistat, pentru oaspeții locuinței tale: check-in, Wi-Fi, regulile casei și recomandări locale, într-un singur link.">
+  <link rel="canonical" href="https://r3wdev.ro/airbnb/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Lorand Sarkozi">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="R3w Development">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:url" content="https://r3wdev.ro/airbnb/">
+  <meta property="og:title" content="R3w AirBnb | Ghidul digital pentru oaspeții tăi">
+  <meta property="og:description" content="Un site privat, nelistat, pentru oaspeții locuinței tale: check-in, Wi-Fi, regulile casei și recomandări locale, într-un singur link.">
+  <meta property="og:image" content="https://r3wdev.ro/assets/og/airbnb.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="R3w AirBnb: ghidul digital pentru oaspeții tăi">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#040A18">
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="../css/service.css">
   <link rel="stylesheet" href="page.css">
@@ -23,6 +38,93 @@
       try { saved = localStorage.getItem('theme'); } catch (e) {}
       root.dataset.theme = saved || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
     })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://r3wdev.ro/airbnb/#service",
+        "name": "Ghid digital pentru oaspeți Airbnb",
+        "description": "Un site privat, nelistat, pentru oaspeții locuinței tale: check-in, Wi-Fi, regulile casei și recomandări locale, într-un singur link.",
+        "url": "https://r3wdev.ro/airbnb/",
+        "provider": {
+          "@type": "ProfessionalService",
+          "@id": "https://r3wdev.ro/#business",
+          "name": "R3w Development",
+          "url": "https://r3wdev.ro/"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "România"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "R3w Development",
+            "item": "https://r3wdev.ro/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AirBnb",
+            "item": "https://r3wdev.ro/airbnb/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://r3wdev.ro/airbnb/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Pot actualiza informațiile singur?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Da. Dacă vrei, primești un panou simplu din care schimbi parola de Wi-Fi, ora de check-in sau recomandările. Dacă nu, îmi scrii și o schimb eu."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Merge pentru mai multe proprietăți?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Da. Fiecare locuință primește ghidul ei, cu informațiile ei, și toate arată la fel de îngrijit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Oaspeții trebuie să instaleze ceva?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nu. Ghidul se deschide direct în browserul telefonului, din linkul primit. Fără aplicații și fără conturi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "În ce limbi poate fi ghidul?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "În ce limbi ai nevoie. De obicei româna, maghiara și engleza, dar se pot adăuga și altele, după oaspeții pe care îi primești."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Se poate trimite linkul automat la fiecare rezervare?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Da, împreună cu R3w Automation. Mesajul de bun venit cu linkul pleacă singur, imediat după rezervare."
+            }
+          }
+        ]
+      }
+    ]
+  }
   </script>
 </head>
 <body>
@@ -530,6 +632,10 @@
         </svg>
       </a>
       <p>© <span id="year"></span> R3w Development. <span data-i18n="footer.rights">Toate drepturile rezervate.</span></p>
+      <nav class="footer__links" aria-label="Informații legale" data-i18n-label="footer.legal">
+        <a href="../confidentialitate/" class="footer__privacy" data-i18n="footer.privacy">Confidențialitate</a>
+        <button type="button" data-consent-open data-i18n="footer.cookies">Setări cookie-uri</button>
+      </nav>
     </div>
       <!-- Quick contact on phones -->
       <div class="quick">
