@@ -278,26 +278,64 @@ if (stage) {
   showScene(0);
 }
 
-// ---------- Portfolio (home page) ----------
+// ---------- Portfolio (home and Development pages) ----------
 
 const projects = document.getElementById('projects');
 
 if (projects) {
-  // Arrows that move the row of projects
-  const carouselBtns = [...document.querySelectorAll('[data-scroll]')];
+  const carousel = projects.closest('.carousel');
+  // The arrows beside the row (desktop) and under it (phones)
+  const carouselBtns = [...carousel.querySelectorAll('[data-scroll]')];
+  const count = carousel.querySelector('.carousel__count');
+  const cards = projects.querySelectorAll('.project');
+  const step = () => cards[0].offsetWidth + 24;
+  const atEnd = () => projects.scrollLeft >= projects.scrollWidth - projects.clientWidth - 2;
 
   const updateCarouselNav = () => {
-    const end = projects.scrollWidth - projects.clientWidth - 2;
-    carouselBtns[0].disabled = projects.scrollLeft <= 2;
-    carouselBtns[1].disabled = projects.scrollLeft >= end;
+    carouselBtns.forEach((btn) => {
+      btn.disabled = Number(btn.dataset.scroll) < 0 ? projects.scrollLeft <= 2 : atEnd();
+    });
+    if (count) {
+      count.querySelector('b').textContent = Math.min(cards.length, Math.round(projects.scrollLeft / step()) + 1);
+      count.querySelector('span').textContent = cards.length;
+    }
+  };
+
+  // Moves on by itself every few seconds and starts over after the last project. It waits
+  // while the visitor hovers, touches or tabs through the row, while the row is off screen
+  // or the tab is hidden, and never runs for people who asked for reduced motion.
+  const AUTOPLAY_MS = 5000;
+  let hovering = false;
+  let focused = false;
+  let touchedAt = 0;
+  let onScreen = false;
+  let timer;
+  const autoplay = () => {
+    clearTimeout(timer);
+    if (reduceMotion || hovering || focused || !onScreen || document.hidden) return;
+    const wait = Math.max(AUTOPLAY_MS, touchedAt + 8000 - Date.now());
+    timer = setTimeout(() => {
+      if (atEnd()) projects.scrollTo({ left: 0 });
+      else projects.scrollBy({ left: step() });
+      autoplay();
+    }, wait);
   };
 
   carouselBtns.forEach((btn) =>
     btn.addEventListener('click', () => {
-      const step = projects.querySelector('.project').offsetWidth + 24;
-      projects.scrollBy({ left: step * Number(btn.dataset.scroll) });
+      projects.scrollBy({ left: step() * Number(btn.dataset.scroll) });
+      autoplay(); // a fresh full pause after the visitor's own click
     })
   );
+  carousel.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { hovering = true; autoplay(); } });
+  carousel.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') { hovering = false; autoplay(); } });
+  carousel.addEventListener('touchstart', () => { touchedAt = Date.now(); autoplay(); }, { passive: true });
+  // Keyboard focus pauses it (a tapped arrow also takes focus, but that shouldn't stop it for good)
+  carousel.addEventListener('focusin', (e) => { if (e.target.matches(':focus-visible')) { focused = true; autoplay(); } });
+  carousel.addEventListener('focusout', () => { focused = false; autoplay(); });
+  new IntersectionObserver(([entry]) => { onScreen = entry.isIntersecting; autoplay(); }, { threshold: 0.4 }).observe(carousel);
+  document.addEventListener('visibilitychange', autoplay);
+
   projects.addEventListener('scroll', updateCarouselNav, { passive: true });
   window.addEventListener('resize', updateCarouselNav);
   updateCarouselNav();

@@ -27,7 +27,7 @@
 
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=5">
+  <link rel="stylesheet" href="css/styles.css?v=6">
   <script>
     // Set the theme before the page paints, so there is no flash of the wrong colours
     (function () {
@@ -574,7 +574,7 @@
               </div>
             </div>
             <div class="project__body">
-              <div class="tags"><span data-i18n="work.tag.business">Site de afacere</span><span data-i18n="work.tag.gallery">Galerie foto</span><span data-i18n="work.tag.reviews">Recenzii Google</span></div>
+              <a class="project__cat" href="development/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>R3w <span>Development</span></span></a>
               <h3>Prestige Detailing Deva</h3>
               <p data-i18n="work.detailing">Site pentru un service auto și atelier de detailing premium din Deva: servicii, galerie foto, recenzii Google și programări.</p>
               <a href="https://prestigedetailing.ro/" class="link" target="_blank" rel="noopener"><span data-i18n="work.visit">Vezi site-ul</span> <span class="arrow" aria-hidden="true">→</span></a>
@@ -600,7 +600,7 @@
               </div>
             </div>
             <div class="project__body">
-              <div class="tags"><span data-i18n="work.tag.showcase">Site de prezentare</span><span data-i18n="work.tag.gallery">Galerie foto</span><span data-i18n="work.tag.booking">Programări online</span></div>
+              <a class="project__cat" href="development/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>R3w <span>Development</span></span></a>
               <h3>PP Barberstudio</h3>
               <p data-i18n="work.barber">Site pentru un barbershop premium din Deva: galerie cu tunsori, prețuri, povestea fondatorului și programări online.</p>
               <a href="https://ppbarberstudio.ro/" class="link" target="_blank" rel="noopener"><span data-i18n="work.visit">Vezi site-ul</span> <span class="arrow" aria-hidden="true">→</span></a>
@@ -627,7 +627,7 @@
               </div>
             </div>
             <div class="project__body">
-              <div class="tags"><span data-i18n="work.tag.guide">Ghid pentru oaspeți</span><span>RO / EN / HU</span><span data-i18n="work.tag.private">Link privat</span></div>
+              <a class="project__cat" href="airbnb/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z"/></svg><span>R3w <span>AirBnb</span></span></a>
               <h3>Salt &amp; Soul Boutique Villa</h3>
               <p data-i18n="work.saltsoul">Ghidul digital al unei vile boutique din Sovata: sosire, parcare, facilități, mic dejun, SPA și locuri de explorat, în română, engleză și maghiară.</p>
               <p class="project__private"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="work.private.note">Ghidul e privat și nelistat: îl văd doar oaspeții care primesc linkul, așa că aici vezi doar capturi de ecran.</span></p>
@@ -654,7 +654,7 @@
               </div>
             </div>
             <div class="project__body">
-              <div class="tags"><span data-i18n="work.tag.guide">Ghid pentru oaspeți</span><span>RO / HU / EN</span><span data-i18n="work.tag.private">Link privat</span></div>
+              <a class="project__cat" href="airbnb/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z"/></svg><span>R3w <span>AirBnb</span></span></a>
               <h3>Apartament Loft, Târgu Mureș</h3>
               <p data-i18n="work.loft">Ghidul unui apartament ultracentral din Târgu Mureș: check-in cu cutie de chei, parcare, Wi-Fi, aparatele din casă, obiective turistice și plecarea, în română, maghiară și engleză.</p>
               <p class="project__private"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="work.private.note">Ghidul e privat și nelistat: îl văd doar oaspeții care primesc linkul, așa că aici vezi doar capturi de ecran.</span></p>
@@ -670,6 +670,12 @@
           </article>
           </div>
           <button type="button" class="round-btn carousel__btn carousel__btn--next" data-scroll="1" aria-label="Înainte" data-i18n-label="ui.next"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+          <!-- Phones: arrows and a counter under the row, so it is clear there is more to swipe -->
+          <div class="carousel__nav">
+            <button type="button" class="round-btn carousel__nav-btn" data-scroll="-1" aria-label="Înapoi" data-i18n-label="ui.prev"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+            <span class="carousel__count"><b>1</b> / <span>1</span></span>
+            <button type="button" class="round-btn carousel__nav-btn" data-scroll="1" aria-label="Înainte" data-i18n-label="ui.next"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+          </div>
         </div>
       </div>
     </section>
@@ -862,7 +868,7 @@
 
   </footer>
 
-  <script src="js/translations.js?v=5"></script>
-  <script src="js/main.js?v=5"></script>
+  <script src="js/translations.js?v=6"></script>
+  <script src="js/main.js?v=6"></script>
 </body>
 </html>
