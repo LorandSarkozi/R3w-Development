@@ -1,5 +1,5 @@
-# How to report a security problem on r3wdev.ro (RFC 9116)
+# How to report a security problem on r3wdev.com (RFC 9116)
 Contact: mailto:r3w.development@gmail.com
 Expires: 2027-11-26T00:00:00.000Z
 Preferred-Languages: ro, hu, en
-Canonical: https://r3wdev.ro/.well-known/security.txt
+Canonical: https://r3wdev.com/.well-known/security.txt

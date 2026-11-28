@@ -1,7 +1,7 @@
 // Hungarian and English texts for the privacy policy. Romanian is in index.html.
 Object.assign(TRANSLATIONS.hu, {
   'meta.title': 'Adatvédelmi és süti tájékoztató | R3w Development',
-  'meta.desc': 'Milyen adatokat gyűjt az r3wdev.ro, miért, meddig őrzi meg őket, és hogyan rendelkezhetsz róluk. A Google Analytics csak a beleegyezéseddel fut.',
+  'meta.desc': 'Milyen adatokat gyűjt az r3wdev.com, miért, meddig őrzi meg őket, és hogyan rendelkezhetsz róluk. A Google Analytics csak a beleegyezéseddel fut.',
 
   'page.back': 'Vissza az oldalra',
   'page.label': 'Adatvédelem',
@@ -10,7 +10,7 @@ Object.assign(TRANSLATIONS.hu, {
   'page.updated': 'Utolsó frissítés: 2026. november 27.',
 
   'page.who.title': 'Ki vagyok',
-  'page.who.p1': 'Az r3wdev.ro az R3w Development oldala, vagyis az enyém: Sarkozi Lorand, Kolozsvár, Románia. Én döntök arról, mi történik az oldalon keletkező adatokkal, és én is felelek értük.',
+  'page.who.p1': 'Az r3wdev.com az R3w Development oldala, vagyis az enyém: Sarkozi Lorand, Kolozsvár, Románia. Én döntök arról, mi történik az oldalon keletkező adatokkal, és én is felelek értük.',
   'page.who.p2': 'Elérsz a',
   'page.who.or': 'címen vagy a',
 
@@ -65,7 +65,7 @@ Object.assign(TRANSLATIONS.hu, {
 
 Object.assign(TRANSLATIONS.en, {
   'meta.title': 'Privacy & Cookie Policy | R3w Development',
-  'meta.desc': 'What data r3wdev.ro collects, why, how long it is kept and how you control it. Google Analytics only runs with your consent.',
+  'meta.desc': 'What data r3wdev.com collects, why, how long it is kept and how you control it. Google Analytics only runs with your consent.',
 
   'page.back': 'Back to the site',
   'page.label': 'Privacy',
@@ -74,7 +74,7 @@ Object.assign(TRANSLATIONS.en, {
   'page.updated': 'Last updated: 27 November 2026',
 
   'page.who.title': 'Who I am',
-  'page.who.p1': 'r3wdev.ro belongs to R3w Development, which is me, Lorand Sarkozi, from Cluj-Napoca, Romania. I decide what happens to the data on this site and I am responsible for it.',
+  'page.who.p1': 'r3wdev.com belongs to R3w Development, which is me, Lorand Sarkozi, from Cluj-Napoca, Romania. I decide what happens to the data on this site and I am responsible for it.',
   'page.who.p2': 'You can reach me at',
   'page.who.or': 'or on',
 

@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://r3wdev.ro/sitemap.xml
+Sitemap: https://r3wdev.com/sitemap.xml
