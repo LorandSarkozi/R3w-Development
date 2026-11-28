@@ -163,8 +163,6 @@
   border-radius: 20px;
   background: var(--glass-bg);
   box-shadow: var(--glass-shadow);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
 }
 .is-on .flow-step__icon { animation: step-lit calc(var(--n) * .9s) linear calc(.3s + var(--i) * .9s) infinite; }
 @keyframes step-lit {

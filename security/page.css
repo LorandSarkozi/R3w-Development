@@ -107,8 +107,6 @@
   font-size: 12px;
   font-weight: 600;
   white-space: nowrap;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
 }
 .radar.is-on .radar__mark { animation: mark-in .45s cubic-bezier(.2, .7, .3, 1) var(--d) both; }
 .radar.is-on .radar__mark i { animation: mark-ping 1.8s ease-out calc(var(--d) + .4s) infinite; }

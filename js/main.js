@@ -115,7 +115,8 @@ const sectionObserver = new IntersectionObserver(
 );
 document.querySelectorAll('main section[id]').forEach((s) => sectionObserver.observe(s));
 
-// Fade elements in as they scroll into view
+// Fade elements in as they scroll into view. It starts a little before they reach the
+// screen, so by the time they are visible they are there, never an empty gap filling in.
 const revealObserver = new IntersectionObserver(
   (entries, obs) => {
     entries.forEach((entry) => {
@@ -124,7 +125,7 @@ const revealObserver = new IntersectionObserver(
       obs.unobserve(entry.target);
     });
   },
-  { threshold: 0.12 }
+  { rootMargin: '0px 0px 12% 0px' }
 );
 document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
 
@@ -141,17 +142,19 @@ function countUp(el) {
   requestAnimationFrame(tick);
 }
 
-// Animated blocks start playing once they are on screen
+// Animated blocks start playing once they are on screen, and their loops pause while
+// they are off it, so a long scroll doesn't leave dozens of animations running unseen
 const animateObserver = new IntersectionObserver(
-  (entries, obs) => {
+  (entries) => {
     entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add('is-on');
-      entry.target.querySelectorAll('[data-count]').forEach(countUp);
-      obs.unobserve(entry.target);
+      const el = entry.target;
+      el.classList.toggle('is-paused', !entry.isIntersecting);
+      if (entry.intersectionRatio < 0.3 || el.classList.contains('is-on')) return;
+      el.classList.add('is-on');
+      el.querySelectorAll('[data-count]').forEach(countUp);
     });
   },
-  { threshold: 0.3 }
+  { threshold: [0, 0.3] }
 );
 document.querySelectorAll('[data-animate]').forEach((el) => animateObserver.observe(el));
 
@@ -253,8 +256,11 @@ if (stage) {
       el.textContent = String(parts[el.dataset.cd]).padStart(2, '0');
     });
   };
-  setInterval(tickCountdown, 1000);
+  setInterval(() => { if (!stage.classList.contains('is-paused')) tickCountdown(); }, 1000);
   tickCountdown();
+
+  // Scrolled away, the reel stops: its scenes and timer pause until it is back on screen
+  new IntersectionObserver(([entry]) => stage.classList.toggle('is-paused', !entry.isIntersecting)).observe(stage);
 
   // The window tilts a little toward the mouse
   if (!reduceMotion && matchMedia('(pointer: fine)').matches) {
@@ -371,6 +377,11 @@ if (quick) {
   }
   window.addEventListener('scroll', updateQuick, { passive: true });
   toggle.addEventListener('click', updateQuick);
+  // Coming back from WhatsApp, a call or the mail app fires no scroll, and a phone's
+  // toolbar sliding away only resizes the page, so check again on those too
+  window.addEventListener('pageshow', updateQuick);
+  window.addEventListener('resize', updateQuick);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) updateQuick(); });
   updateQuick();
 }
 
