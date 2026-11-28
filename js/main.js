@@ -3,7 +3,7 @@ const CONTACT_EMAIL = 'r3w.development@gmail.com';
 
 // Your Google Analytics 4 ID (Admin > Data streams), e.g. 'G-AB12CD34EF'.
 // Analytics loads only after the visitor accepts cookies; while this is empty, nothing is sent.
-const GA_MEASUREMENT_ID = '';
+const GA_MEASUREMENT_ID = 'G-SJ9N1X3VF7';
 
 const root = document.documentElement;
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
