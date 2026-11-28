@@ -284,9 +284,8 @@ const projects = document.getElementById('projects');
 
 if (projects) {
   const carousel = projects.closest('.carousel');
-  // The arrows beside the row (desktop) and under it (phones)
+  // The arrows on either side of the row
   const carouselBtns = [...carousel.querySelectorAll('[data-scroll]')];
-  const count = carousel.querySelector('.carousel__count');
   const cards = projects.querySelectorAll('.project');
   const step = () => cards[0].offsetWidth + 24;
   const atEnd = () => projects.scrollLeft >= projects.scrollWidth - projects.clientWidth - 2;
@@ -295,10 +294,6 @@ if (projects) {
     carouselBtns.forEach((btn) => {
       btn.disabled = Number(btn.dataset.scroll) < 0 ? projects.scrollLeft <= 2 : atEnd();
     });
-    if (count) {
-      count.querySelector('b').textContent = Math.min(cards.length, Math.round(projects.scrollLeft / step()) + 1);
-      count.querySelector('span').textContent = cards.length;
-    }
   };
 
   // Moves on by itself every few seconds and starts over after the last project. It waits
