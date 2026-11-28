@@ -602,3 +602,8 @@
   .bnb-chip { animation: none !important; }
   .bnb-guide__map i { animation: none; }
 }
+
+/* ---------- A real guide in use ---------- */
+
+.real-example { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+@media (max-width: 760px) { .real-example { grid-template-columns: minmax(0, 1fr); } }

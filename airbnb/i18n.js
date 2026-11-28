@@ -99,6 +99,9 @@ Object.assign(TRANSLATIONS.hu, {
   'page.priv.linkTitle': 'A vendég linkje',
   'page.priv.badge2': 'Csak linkkel érhető el',
 
+  'page.real.label': 'Valódi példa',
+  'page.real.title': 'Valódi, használatban lévő kalauzok',
+  'page.real.sub': 'Egy szovátai boutique villa és egy marosvásárhelyi apartman, amelyeket a vendégek három nyelven használnak.',
   'page.flow.label': 'Hogyan működik',
   'page.flow.title': 'A foglalástól az értékelésig',
   'page.flow.p1': 'Az útmutató csendben teszi a dolgát, attól a pillanattól, hogy valaki foglal, addig, amíg elégedetten távozik.',
@@ -253,6 +256,9 @@ Object.assign(TRANSLATIONS.en, {
   'page.priv.linkTitle': "The guest's link",
   'page.priv.badge2': 'Link-only access',
 
+  'page.real.label': 'Real example',
+  'page.real.title': 'Real guides, in use',
+  'page.real.sub': 'A boutique villa in Sovata and an apartment in Târgu Mureș, used by guests in three languages.',
   'page.flow.label': 'How it works',
   'page.flow.title': 'From booking to review',
   'page.flow.p1': 'The guide quietly does its job, from the moment someone books until they leave happy.',

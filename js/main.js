@@ -301,51 +301,55 @@ if (projects) {
   projects.addEventListener('scroll', updateCarouselNav, { passive: true });
   window.addEventListener('resize', updateCarouselNav);
   updateCarouselNav();
+}
 
-  // Screenshot slider inside each project
-  document.querySelectorAll('.shots').forEach((shots) => {
-    const track = shots.querySelector('.shots__track');
-    const slides = [...track.children];
-    if (slides.length < 2) {
-      shots.classList.add('is-single');
-      return;
-    }
+// Screenshot slider inside each project card, wherever cards appear (not only the home row)
+document.querySelectorAll('.shots').forEach((shots) => {
+  const track = shots.querySelector('.shots__track');
+  const slides = [...track.children];
+  if (slides.length < 2) {
+    shots.classList.add('is-single');
+    return;
+  }
 
-    const prev = shots.querySelector('.shots__btn--prev');
-    const next = shots.querySelector('.shots__btn--next');
-    const url = shots.closest('.browser').querySelector('.browser__url');
-    const addr = url.querySelector('.browser__addr');
-    const site = url.href;
-    const domain = addr.textContent;
-    const current = () => Math.round(track.scrollLeft / track.clientWidth);
-    const go = (i) => track.scrollTo({ left: i * track.clientWidth });
+  const prev = shots.querySelector('.shots__btn--prev');
+  const next = shots.querySelector('.shots__btn--next');
+  const url = shots.closest('.browser').querySelector('.browser__url');
+  const addr = url.querySelector('.browser__addr');
+  // Private guides have no address to visit, so their bar keeps its label
+  const isLink = url.tagName === 'A';
+  const site = isLink ? url.href : '';
+  const domain = addr.textContent;
+  const current = () => Math.round(track.scrollLeft / track.clientWidth);
+  const go = (i) => track.scrollTo({ left: i * track.clientWidth });
 
-    const dots = slides.map((_, i) => {
-      const dot = document.createElement('button');
-      dot.type = 'button';
-      dot.setAttribute('aria-label', `${i + 1} / ${slides.length}`);
-      dot.addEventListener('click', () => go(i));
-      shots.querySelector('.shots__dots').append(dot);
-      return dot;
-    });
+  const dots = slides.map((_, i) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.setAttribute('aria-label', `${i + 1} / ${slides.length}`);
+    dot.addEventListener('click', () => go(i));
+    shots.querySelector('.shots__dots').append(dot);
+    return dot;
+  });
 
-    const update = () => {
-      const i = current();
-      dots.forEach((dot, k) => dot.classList.toggle('is-active', k === i));
-      // the address bar follows the page on screen, like a real browser
+  const update = () => {
+    const i = current();
+    dots.forEach((dot, k) => dot.classList.toggle('is-active', k === i));
+    // the address bar follows the page on screen, like a real browser
+    if (isLink) {
       const path = slides[i].dataset.path || '';
       addr.textContent = domain + (path ? `/${path}` : '');
       url.href = site + path;
-      prev.disabled = i === 0;
-      next.disabled = i === slides.length - 1;
-    };
+    }
+    prev.disabled = i === 0;
+    next.disabled = i === slides.length - 1;
+  };
 
-    prev.addEventListener('click', () => go(current() - 1));
-    next.addEventListener('click', () => go(current() + 1));
-    track.addEventListener('scroll', update, { passive: true });
-    update();
-  });
-}
+  prev.addEventListener('click', () => go(current() - 1));
+  next.addEventListener('click', () => go(current() + 1));
+  track.addEventListener('scroll', update, { passive: true });
+  update();
+});
 
 // ---------- Quick contact button (phones) ----------
 

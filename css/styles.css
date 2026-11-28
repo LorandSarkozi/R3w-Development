@@ -1316,6 +1316,23 @@ img { max-width: 100%; display: block; }
   stroke-linecap: round;
 }
 [data-theme="light"] .browser__url svg { stroke: currentColor; }
+/* Private guides (no address to visit) look the same but don't react like a link */
+span.browser__url { cursor: default; }
+span.browser__url:hover { color: var(--muted); border-color: var(--glass-border); }
+.browser__live--private svg { width: 11px; height: 11px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Under a private project, in place of the "Visit site" link */
+.project__private {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.project__private svg { flex: none; width: 16px; height: 16px; margin-top: 2px; fill: none; stroke: var(--jade); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+[data-theme="light"] .project__private svg { stroke: var(--text); }
 
 .browser__live {
   justify-self: end;
@@ -1437,15 +1454,6 @@ img { max-width: 100%; display: block; }
 .project__body > p { color: var(--muted); font-size: 15px; margin-bottom: 20px; flex: 1; }
 
 /* What the client says about working together */
-.quote {
-  margin: 0 0 22px;
-  padding: 16px 18px;
-  border-left: 3px solid var(--jade);
-  border-radius: 4px 14px 14px 4px;
-  background: var(--sk);
-}
-.quote p { margin-bottom: 8px; color: var(--text); font-size: 15px; line-height: 1.55; }
-.quote footer { font-size: 13px; color: var(--muted); }
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .tags span {
