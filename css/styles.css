@@ -1746,29 +1746,73 @@ img { max-width: 100%; display: block; }
 
 /* ---------- Footer ---------- */
 
-.footer { padding: 36px 0; border-top: 1px solid var(--border); }
-.footer__inner {
-  display: flex;
-  align-items: center;
+.footer { padding-top: 64px; border-top: 1px solid var(--border); }
+
+/* Brand, navigation, contact, legal */
+.footer__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) auto auto auto;
   justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
+  gap: 40px 72px;
 }
-.footer p { color: var(--muted); font-size: 14px; }
-.footer__links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
-.footer__links a,
-.footer__links button {
+.footer .wordmark { height: 58px; }
+.wordmark__sub { fill: var(--muted); }
+.footer__tagline { max-width: 290px; margin: 20px 0 24px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+
+.footer__social { display: flex; gap: 12px; }
+.footer__social a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  transition: border-color .2s ease, color .2s ease, transform .2s ease;
+}
+.footer__social a:hover { border-color: var(--jade); color: var(--jade); transform: translateY(-2px); }
+.footer__social svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+.footer__title {
+  margin-bottom: 18px;
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.footer__pair { display: flex; gap: 48px; }
+.footer__list { display: grid; gap: 12px; list-style: none; padding: 0; margin: 0; color: var(--muted); font-size: 15px; }
+.footer__list a,
+.footer__list button {
   padding: 0;
   border: 0;
   background: none;
   font: inherit;
-  font-size: 14px;
   color: var(--muted);
   cursor: pointer;
   transition: color .2s ease;
 }
-.footer__links a:hover,
-.footer__links button:hover { color: var(--text); }
+.footer__list a:hover,
+.footer__list button:hover { color: var(--text); }
+
+/* Two classes on purpose: this element is also a .container, whose padding shorthand comes later
+   in this file and would otherwise wipe out these values (and only top/bottom, to keep its sides) */
+.footer .footer__bottom { margin-top: 56px; padding-top: 22px; padding-bottom: 26px; border-top: 1px solid var(--border); }
+.footer__bottom p { color: var(--muted); font-size: 14px; }
+
+/* Tablets: the brand takes the full first row, the three link columns share the second */
+@media (max-width: 1024px) {
+  .footer__grid { grid-template-columns: repeat(3, auto); }
+  .footer__brand { grid-column: 1 / -1; }
+}
+/* Phones: one column. The extra room at the bottom keeps the floating contact button off the text */
+@media (max-width: 640px) {
+  .footer { padding-top: 52px; }
+  .footer__grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .footer .footer__bottom { margin-top: 44px; padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
+}
 
 /* ---------- Cookie consent ---------- */
 

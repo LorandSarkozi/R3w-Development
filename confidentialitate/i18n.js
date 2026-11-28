@@ -7,10 +7,10 @@ Object.assign(TRANSLATIONS.hu, {
   'page.label': 'Adatvédelem',
   'page.title': 'Az adataid, <span class="mark">érthetően.</span>',
   'page.lead': 'Milyen adatokat gyűjtök, miért, meddig őrzöm meg őket, és hogyan rendelkezhetsz róluk. Röviden: a beleegyezésed nélkül az oldal egyetlen sütit sem használ.',
-  'page.updated': 'Utolsó frissítés: 2026. november 26.',
+  'page.updated': 'Utolsó frissítés: 2026. november 27.',
 
   'page.who.title': 'Ki vagyok',
-  'page.who.p1': 'Az r3wdev.ro az R3w Development oldala, vagyis az enyém: Sarkozi Lorand, Déva, Románia. Én döntök arról, mi történik az oldalon keletkező adatokkal, és én is felelek értük.',
+  'page.who.p1': 'Az r3wdev.ro az R3w Development oldala, vagyis az enyém: Sarkozi Lorand, Kolozsvár, Románia. Én döntök arról, mi történik az oldalon keletkező adatokkal, és én is felelek értük.',
   'page.who.p2': 'Elérsz a',
   'page.who.or': 'címen vagy a',
 
@@ -41,7 +41,7 @@ Object.assign(TRANSLATIONS.hu, {
 
   'page.who2.title': 'Ki látja még az adatokat',
   'page.who2.google': '<b>A Google</b> (Google Ireland Limited) a statisztikához, csak ha elfogadtad. A Google az adatokat az USA-ban is kezelheti, az EU–USA adatvédelmi keretrendszer (Data Privacy Framework) alapján. A Google Signalst és mindenféle hirdetési felhasználást kikapcsoltam.',
-  'page.who2.mail': '<b>Az e-mail-szolgáltatóm</b> (Yahoo), ahová a nekem küldött e-mailek érkeznek.',
+  'page.who2.mail': '<b>Az e-mail-szolgáltatóm</b> (a Google Gmail szolgáltatása), ahová a nekem küldött e-mailek érkeznek.',
   'page.who2.wa': '<b>A WhatsApp</b> (Meta), ha ott írsz nekem.',
   'page.who2.sell': 'Az adataidat nem adom el, és senki másnak nem adom tovább.',
 
@@ -56,7 +56,7 @@ Object.assign(TRANSLATIONS.hu, {
   'page.rights.r2': 'kijavítsam vagy töröljem őket;',
   'page.rights.r3': 'csak korlátozottan vagy egyáltalán ne használjam őket;',
   'page.rights.r4': 'olyan formátumban küldjem el őket, amelyet máshová is magaddal vihetsz.',
-  'page.rights.p2': 'Írj a lorand.sarkozi25@yahoo.com címre, és legfeljebb egy hónapon belül válaszolok. Ha visszavonod a statisztikához adott beleegyezésed, az nem érinti a korábban gyűjtött adatokat.',
+  'page.rights.p2': 'Írj a r3w.development@gmail.com címre, és legfeljebb egy hónapon belül válaszolok. Ha visszavonod a statisztikához adott beleegyezésed, az nem érinti a korábban gyűjtött adatokat.',
   'page.rights.p3': 'Ha úgy érzed, nem tartottam tiszteletben a jogaidat, panaszt tehetsz a romániai adatvédelmi hatóságnál (ANSPDCP):',
 
   'page.changes.title': 'Változások',
@@ -71,10 +71,10 @@ Object.assign(TRANSLATIONS.en, {
   'page.label': 'Privacy',
   'page.title': 'Your data, <span class="mark">in plain words.</span>',
   'page.lead': 'What data I collect, why, how long I keep it and how you control it. In short: without your consent, this site uses no cookies at all.',
-  'page.updated': 'Last updated: 26 November 2026',
+  'page.updated': 'Last updated: 27 November 2026',
 
   'page.who.title': 'Who I am',
-  'page.who.p1': 'r3wdev.ro belongs to R3w Development, which is me, Lorand Sarkozi, from Deva, Romania. I decide what happens to the data on this site and I am responsible for it.',
+  'page.who.p1': 'r3wdev.ro belongs to R3w Development, which is me, Lorand Sarkozi, from Cluj-Napoca, Romania. I decide what happens to the data on this site and I am responsible for it.',
   'page.who.p2': 'You can reach me at',
   'page.who.or': 'or on',
 
@@ -105,7 +105,7 @@ Object.assign(TRANSLATIONS.en, {
 
   'page.who2.title': 'Who else sees the data',
   'page.who2.google': '<b>Google</b> (Google Ireland Limited), for statistics, only if you accepted. Google may also process the data in the US, under the EU-US Data Privacy Framework. I have turned off Google Signals and any use for advertising.',
-  'page.who2.mail': '<b>My email provider</b> (Yahoo), where the emails you send me arrive.',
+  'page.who2.mail': '<b>My email provider</b> (Gmail, by Google), where the emails you send me arrive.',
   'page.who2.wa': '<b>WhatsApp</b> (Meta), if you choose to message me there.',
   'page.who2.sell': 'I don\'t sell your data or pass it on to anyone else.',
 
@@ -120,7 +120,7 @@ Object.assign(TRANSLATIONS.en, {
   'page.rights.r2': 'correct or delete it;',
   'page.rights.r3': 'use it only in a limited way, or not at all;',
   'page.rights.r4': 'send it to you in a format you can take elsewhere.',
-  'page.rights.p2': 'Write to me at lorand.sarkozi25@yahoo.com and I will reply within one month at most. Withdrawing your consent for statistics doesn\'t affect what was collected before.',
+  'page.rights.p2': 'Write to me at r3w.development@gmail.com and I will reply within one month at most. Withdrawing your consent for statistics doesn\'t affect what was collected before.',
   'page.rights.p3': 'If you think I haven\'t respected your rights, you can complain to the Romanian data protection authority (ANSPDCP):',
 
   'page.changes.title': 'Changes',
